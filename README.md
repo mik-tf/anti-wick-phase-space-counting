@@ -2,7 +2,9 @@
 
 Michaël Perreault (ORCID 0009-0003-0017-7658), Independent researcher
 
-Version 1.0, 2026-12-25.
+Version 1.0.1, 2026-12-25.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25641768.svg)](https://doi.org/10.5281/zenodo.25641768)
 
 Analytic proofs and directed-rounding C99 interval certificates for sharp phase-space eigenvalue counting bounds of power-type anti-Wick (Toeplitz, Berezin) operators on Bargmann-Fock space over C^d.
 
@@ -34,7 +36,7 @@ This compiles `code/cert_antiwick.c` at both `-O0` and `-O2` with `-std=gnu11 -m
 
 ## Cite as
 
-Michaël Perreault (2026). *Sharp phase-space counting bounds for power-type anti-Wick operators*, version 1.0 (DOI to be added). URL: https://github.com/mik-tf/anti-wick-phase-space-counting
+Michaël Perreault (2026). *Sharp phase-space counting bounds for power-type anti-Wick operators*, version 1.0.1 (DOI: [10.5281/zenodo.25641768](https://doi.org/10.5281/zenodo.25641768)). URL: https://github.com/mik-tf/anti-wick-phase-space-counting
 
 ## Licenses
 

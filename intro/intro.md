@@ -25,7 +25,7 @@ header_title: "Does each quantum state get its room?"
 
 **Keywords.** Phase space; quantization; counting quantum levels; Weyl law; Pólya's conjecture.
 
-*Version 1.0, 2026-12-25. This text is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-25. DOI: [10.5281/zenodo.25641768](https://doi.org/10.5281/zenodo.25641768). This text is licensed under CC BY 4.0.*
 
 # One state, one cell {#sec.onecell}
 

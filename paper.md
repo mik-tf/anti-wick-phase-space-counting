@@ -29,7 +29,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** Primary 47B35; secondary 81S30, 35P20, 33B15.
 
-*Version 1.0, 2026-12-25. CC BY 4.0; the accompanying code is MIT-licensed.*
+*Version 1.0.1, 2026-12-25. DOI: [10.5281/zenodo.25641768](https://doi.org/10.5281/zenodo.25641768). CC BY 4.0; the accompanying code is MIT-licensed.*
 
 # Introduction {#sec.intro}
 
@@ -436,7 +436,7 @@ The radial structure is used in an essential way: it makes the operator diagonal
 
 # Code and data {#sec.code}
 
-The code and data are archived at https://github.com/mik-tf/anti-wick-phase-space-counting; the archived DOI is added in version 1.0.1. The command `bash code/run_all.sh` repeats every certificate and check; it needs an x86-64 Linux machine with `gcc`, `binutils` and Python with `mpmath`. The folder `code/` contains the interval program `cert_antiwick.c`, the script `run_all.sh`, which compiles it at two optimization levels, runs all certificates and sabotage tests and compares the outputs, the script `replay.sh`, which reruns one certificate, the cross-check `verify_mpmath.py` and the figure script `generate_figures.py`. The outputs behind Table 3 are, in order, `cert_roots.txt`, `cert_staircase.txt`, `cert_polya.txt` and `cert_endpoint.txt` in `results/`, with checksums in `results/SHA256SUMS`. The outputs at optimization levels `-O0` and `-O2` are byte-identical. Three sabotage runs, with a wrong threshold, a wrong constant and a wrong root, fail as they should. The file `code/c99_guard.log` records that the binaries contain no fused multiply-add, no x87 arithmetic, no hardware square root and no call to the mathematical library.
+The code and data are archived at https://github.com/mik-tf/anti-wick-phase-space-counting (DOI: 10.5281/zenodo.25641768). The command `bash code/run_all.sh` repeats every certificate and check; it needs an x86-64 Linux machine with `gcc`, `binutils` and Python with `mpmath`. The folder `code/` contains the interval program `cert_antiwick.c`, the script `run_all.sh`, which compiles it at two optimization levels, runs all certificates and sabotage tests and compares the outputs, the script `replay.sh`, which reruns one certificate, the cross-check `verify_mpmath.py` and the figure script `generate_figures.py`. The outputs behind Table 3 are, in order, `cert_roots.txt`, `cert_staircase.txt`, `cert_polya.txt` and `cert_endpoint.txt` in `results/`, with checksums in `results/SHA256SUMS`. The outputs at optimization levels `-O0` and `-O2` are byte-identical. Three sabotage runs, with a wrong threshold, a wrong constant and a wrong root, fail as they should. The file `code/c99_guard.log` records that the binaries contain no fused multiply-add, no x87 arithmetic, no hardware square root and no call to the mathematical library.
 
 # Use of AI {#sec.ai .unnumbered}
 
