@@ -1,0 +1,6 @@
+RESULT control-threshold checks=1414 fails=0 PASS
+RESULT control-constant checks=2 fails=0 PASS
+RESULT control-root checks=21 fails=0 PASS
+RESULT sabotage-threshold checks=1414 fails=901 FAIL
+RESULT sabotage-constant checks=1 fails=1 FAIL
+RESULT sabotage-root checks=21 fails=7 FAIL

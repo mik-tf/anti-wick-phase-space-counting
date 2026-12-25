@@ -1,0 +1,32 @@
+{
+  "title": "Sharp phase-space counting bounds for power-type anti-Wick operators",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/anti-wick-phase-space-counting",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>Let T be the anti-Wick (Toeplitz) operator on Bargmann-Fock space over C^d with symbol |z|^(2p), p &gt; -d (and ln|z|^2 for p = 0). Comparing its eigenvalue counting function N(lambda) with the phase-space volume V(lambda) of the corresponding sublevel or superlevel set, we prove that the Polya-type bound N(lambda) &lt;= V(lambda) holds at every energy if and only if p &gt;= 2 - d, with sufficiency extending to every monotone radial symbol F(|z|^2) for which r^(d-1)|F'(r)| is nondecreasing. Below the threshold we determine the exact best constant K(d,p) = sup_lambda N/V: a staircase of finite maximising levels climbing across explicit switching roots for d &gt;= 2 and 1 - d &lt; p &lt; 2 - d, and the ground state for -d &lt; p &lt;= 1 - d (and all -1 &lt; p &lt; 1 at d = 1), with K(d, 1-d) = d / ((d-1)!)^(1/(d-1)) increasing from 2 to e for d &gt;= 2 and quadratic borderline excess as p approaches 2 - d from below.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "https://orcid.org/0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "anti-Wick quantization",
+    "Toeplitz operators",
+    "Bargmann-Fock space",
+    "Berezin-Lieb inequality",
+    "Polya inequality",
+    "eigenvalue counting",
+    "Gamma function ratios"
+  ],
+  "language": "eng"
+}

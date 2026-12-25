@@ -1,0 +1,6 @@
+O0: FMA=0 x87=0 hwsqrt=0 libm=0
+O2: FMA=0 x87=0 hwsqrt=0 libm=0
+roots: -O0 == -O2 (sha256=b4e4a26dd8912f05f200fc7f98c9e3140a89bb1f9f30d3b5ba35bfd4a948f27d)
+staircase: -O0 == -O2 (sha256=831eef3075af8686097a430d5f7d68d569a028164614b8b4b34afb348e9e29aa)
+polya: -O0 == -O2 (sha256=3820b429572c5c8dd848c925e7e71955bcec5388618cd4a86d5e9379b57aec30)
+endpoint: -O0 == -O2 (sha256=485eacb48fbc7eae2efef9eb22bfbaea988dd28f087df5c15264ac7a6f229841)

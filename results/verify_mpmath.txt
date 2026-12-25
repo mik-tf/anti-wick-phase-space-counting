@@ -1,0 +1,13 @@
+roots inside certified brackets: 70
+constants and maximal levels confirmed: 42
+integral formula confirmed at 40 points
+direct counts confirmed: 72
+near threshold d=2 eta=0.02 (K-1)/leading = 1.0003295
+near threshold d=2 eta=0.01 (K-1)/leading = 1.0000826
+near threshold d=3 eta=0.02 (K-1)/leading = 1.0052015
+near threshold d=3 eta=0.01 (K-1)/leading = 1.0025566
+near threshold d=5 eta=0.02 (K-1)/leading = 1.0076917
+near threshold d=5 eta=0.01 (K-1)/leading = 1.0037977
+without the condition, d=3, F=1/r+1/r^2: N/Weyl at level 0 = 1.416407865
+comparison theorem confirmed at 18 levels
+RESULT verify_mpmath fails=0 PASS

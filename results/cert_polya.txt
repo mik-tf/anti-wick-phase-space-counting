@@ -1,0 +1,11 @@
+# Polya side: delta > 0 and ln(N/W) < 0 for p = 2-d+j/4, j = 0..24, k = 0..100
+# (d,p) = (1,1), where N/W = 1 at every level, is excluded
+d=1 checks=4848 fails=0
+d=2 checks=5050 fails=0
+d=3 checks=5050 fails=0
+d=4 checks=5050 fails=0
+d=5 checks=5050 fails=0
+d=6 checks=5050 fails=0
+d=7 checks=5050 fails=0
+d=8 checks=5050 fails=0
+RESULT polya checks=40198 fails=0 PASS

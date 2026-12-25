@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Sharp phase-space counting bounds for power-type anti-Wick operators"
+type: article
+authors:
+  - family-names: Perreault
+    given-names: Michaël
+    orcid: "https://orcid.org/0009-0003-0017-7658"
+    affiliation: Independent researcher
+date-released: 2026-12-25
+version: "1.0"
+repository-code: "https://github.com/mik-tf/anti-wick-phase-space-counting"
+license: CC-BY-4.0
+keywords:
+  - anti-Wick quantization
+  - Toeplitz operators
+  - Bargmann-Fock space
+  - Berezin-Lieb inequality
+  - Polya inequality
+  - eigenvalue counting
+  - Gamma function ratios
